@@ -464,139 +464,290 @@ td:first-child {
     line-height: 1.4 !important;
 }
 
-/* ADAPTACIÓ A MÒBILS */
-@media (max-width: 650px) {
+/* ==========================================
+   SUPER BOWL LEGACY
+   ADAPTACIO MOBILE - SUPER BOWL I
+   Versio corregida sobre el codi actual
+========================================== */
+
+@media screen and (max-width: 650px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* NAVEGACIO */
     header {
+        padding: 18px 10px;
         justify-content: center;
-        text-align: center;
     }
 
     nav {
+        width: 100%;
         justify-content: center;
         gap: 16px;
+        margin-left: 0;
     }
 
+    nav a {
+        font-size: 12px;
+    }
+
+    /* CONTENIDOR */
     .container {
         width: 94%;
-        margin-top: 14px;
+        max-width: 100%;
+        margin: 14px auto 35px;
     }
 
+    /* FLETXA DE NAVEGACIO */
+    .fitxa-navigation {
+        position: static;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        padding: 0 5px;
+        margin-bottom: 10px;
+        pointer-events: auto;
+    }
+
+    .fitxa-navigation a {
+        font-size: 34px;
+    }
+
+    /* CAPCALERA SUPER BOWL */
     .hero {
-        padding: 0 18px;
-        grid-template-columns: minmax(0, 1fr) 125px;
-        column-gap: 12px;
-        row-gap: 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        padding: 18px 14px 12px;
+        gap: 5px;
+        align-items: center;
     }
 
     .hero h1 {
-        font-size: clamp(28px, 7vw, 40px);
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
+        text-align: center;
+        font-size: clamp(29px, 8vw, 40px);
+        line-height: 1.15;
     }
 
     .hero-art {
-        min-height: 150px;
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        min-height: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: none;
     }
 
     .hero-art img {
-        width: 140px;
-        height: 150px;
+        width: 190px;
+        max-width: 100%;
+        height: 125px;
+        object-fit: contain;
+        margin: 0 auto;
     }
 
     .hero-details {
+        grid-column: 1;
+        grid-row: 3;
+        width: 100%;
+        white-space: normal;
+        text-align: center;
         font-size: 13px;
         line-height: 1.8;
+        padding-bottom: 8px;
+        margin-top: 5px;
     }
 
-    .team-info {
-        grid-template-columns: 1fr;
-    }
-
-    .team-info-card {
-        padding: 15px;
-        gap: 12px;
-    }
-
-    .team-info-card img {
-        width: 70px;
-        height: 70px;
-    }
-
+    /* MARCADOR FINAL */
     .score-card {
-        padding: 5px 10px;
+        padding: 5px 8px;
+        margin-top: 12px;
     }
 
     .score-team-row {
-        grid-template-columns: 58px minmax(0, 1fr) 55px;
-        gap: 10px;
-        min-height: 88px;
-        padding: 10px 2px;
+        display: grid;
+        grid-template-columns: 52px minmax(0, 1fr) 38px;
+        align-items: center;
+        column-gap: 6px;
+        min-height: 76px;
+        height: auto;
+        padding: 8px 2px;
     }
 
-    .score-team-logo {
-        width: 54px;
-        height: 54px;
+    /* LOGO CHIEFS */
+    .score-team-row:first-child .score-team-logo {
+        width: 50px;
+        height: 48px;
+        object-fit: contain;
+        transform: none !important;
+        margin: 0;
     }
 
+    /* LOGO PACKERS */
+    .score-team-row:last-child .score-team-logo {
+        width: 50px;
+        height: 48px;
+        object-fit: contain;
+        transform: none !important;
+        margin: 0;
+    }
+
+    /* NOMS DELS EQUIPS */
     .score-team-name {
-        font-size: 14px;
-        letter-spacing: 0.5px;
-        white-space: nowrap;
+        font-size: clamp(11px, 3.5vw, 15px);
+        letter-spacing: 0;
+        line-height: 1.15;
+        white-space: normal;
+        padding: 0 !important;
+        text-align: left;
+        transform: none !important;
+        min-width: 0;
     }
 
+    /* MARCADORS */
     .score-team-points {
-        font-size: 42px;
+        font-size: 30px;
+        padding: 0 !important;
+        text-align: right;
+        transform: none !important;
     }
 
+    /* INFORMACIO DELS EQUIPS */
+    .team-info {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 12px;
+    }
+
+    .team-info-card {
+        min-height: 0;
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .team-info-card h2 {
+        font-size: 18px;
+        line-height: 1.3;
+    }
+
+    .team-info-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* MARCADOR PER QUARTS */
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        min-width: 480px;
+    }
+
+    th {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+
+    td {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+
+    /* GAME HIGHLIGHTS */
     .highlights {
         grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 12px;
     }
 
     .highlight-card {
+        width: 100%;
         min-height: 130px;
+        padding: 18px 14px;
+    }
+
+    .highlights .highlight-card h3 {
+        font-size: 15px;
+    }
+
+    /* HIMNE AMERICA */
+    .usa-flag {
+        width: 80px;
+    }
+
+    .anthem-card .anthem-artist {
+        font-size: 12px !important;
+        line-height: 1.5 !important;
+        margin-top: 12px;
+    }
+
+    /* MVP */
+    .mvp-card .mvp-player {
+        font-size: 21px;
+    }
+
+    .mvp-card .mvp-team {
+        font-size: 15px;
+    }
+
+    .mvp-card .mvp-position {
+        font-size: 13px;
+    }
+
+    /* HALFTIME SHOW */
+    .highlights .highlight-card:last-child p {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+    }
+
+    /* PEU DE PAGINA */
+    footer {
+        padding: 25px 12px;
+        font-size: 11px;
+        line-height: 1.6;
     }
 }
 
-/* MÉS ESPAI SOTA HALFTIME SHOW */
-.highlights .highlight-card:last-child h3 {
-    margin-bottom: 14px !important;
-}
+/* MOBILS PETITS */
+@media screen and (max-width: 360px) {
 
-/* COLORS DELS EQUIPS AL MARCADOR PER QUARTS */
-tbody tr:first-child td:first-child {
-    color: #E31837 !important;
-}
+    nav {
+        gap: 11px;
+    }
 
-tbody tr:last-child td:first-child {
-    color: #3B7050 !important;
-}
+    nav a {
+        font-size: 11px;
+    }
 
-    /* DESPLAÇAR LOGOS I NOMS CAP A LA DRETA */
-.score-team-logo {
-    transform: translateX(40px);
-}
+    .score-team-row {
+        grid-template-columns: 45px minmax(0, 1fr) 34px;
+        column-gap: 4px;
+    }
 
-.score-team-name {
-    transform: translateX(15px);
-}
+    .score-team-row:first-child .score-team-logo,
+    .score-team-row:last-child .score-team-logo {
+        width: 43px;
+        height: 43px;
+    }
 
-.team-info-card p strong {
-    color: #ffffff !important;
-}
+    .score-team-name {
+        font-size: 11px;
+    }
 
-.team-info-card .coach-label {
-    color: #d4af37 !important;
-    font-weight: bold;
+    .score-team-points {
+        font-size: 27px;
+    }
 }
-
-.team-info-card .coach-name {
-    color: #d4af37 !important;
-    font-weight: bold;
-}
-
-.highlight-card.mvp-card p.mvp-position {
-    color: #aeb8c9 !important;
-    -webkit-text-fill-color: #aeb8c9 !important;
-}
-    
 </style>
     
 </head>

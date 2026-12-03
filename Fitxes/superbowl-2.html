@@ -19,15 +19,16 @@ footer {
 
 /* NAVEGACIÓ ENTRE FITXES */
 .fitxa-navigation {
-    position: absolute;
-    top: 60px;
-    left: 0;
-    right: 0;
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
     padding: 0 5px;
+    margin-bottom: 10px;
     pointer-events: none;
     z-index: 10;
 }
@@ -580,8 +581,7 @@ tbody tr:last-child td:first-child {
 }
 
 /* ==================================================
-   FILA 1 I FILA 2 - ADAPTACIO MOBILE COPIADA
-   EXACTAMENT DE LA FITXA 1
+   FILA 1 I FILA 2 - ADAPTACIO MOBILE
 ================================================== */
 
 @media screen and (max-width: 650px) {
@@ -661,6 +661,7 @@ tbody tr:last-child td:first-child {
         transform: none !important;
     }
 
+    /* ELS DOS NOMS COMENCEN EXACTAMENT AL MATEIX LLOC */
     .score-team-name {
         font-family: Arial, Helvetica, sans-serif !important;
         font-size: clamp(19px, 5.5vw, 25px) !important;
@@ -669,8 +670,8 @@ tbody tr:last-child td:first-child {
         letter-spacing: 0 !important;
         line-height: 1 !important;
         white-space: nowrap;
-        text-align: center;
-        justify-self: center;
+        text-align: left !important;
+        justify-self: start !important;
         padding: 0 !important;
         margin: 0 !important;
         transform: none !important;

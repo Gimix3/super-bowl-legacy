@@ -579,108 +579,114 @@ tbody tr:last-child td:first-child {
     transform: translateX(15px);
 }
 
-/* ADAPTACIÓ MÒBIL EXACTA DEL MODEL DEFINITIU DE LA FITXA 1 */
-@media (max-width: 650px) {
+/* ==================================================
+   FILA 1 I FILA 2 - ADAPTACIO MOBILE COPIADA
+   EXACTAMENT DE LA FITXA 1
+================================================== */
 
-    /* FILA 1: TÍTOL, LOGO I DADES */
+@media screen and (max-width: 650px) {
+
+    /* FILA 1: CAPCALERA SUPER BOWL */
     .hero {
-        padding: 0 18px;
-        grid-template-columns: minmax(0, 1fr) 125px;
-        grid-template-rows: auto auto;
-        column-gap: 12px;
-        row-gap: 0;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        padding: 18px 14px 12px;
+        gap: 5px;
         align-items: center;
     }
 
     .hero h1 {
         grid-column: 1;
         grid-row: 1;
-        font-size: clamp(28px, 7vw, 40px);
-        line-height: 1.1;
+        width: 100%;
+        text-align: center;
+        font-size: clamp(29px, 8vw, 40px);
+        line-height: 1.15;
     }
 
     .hero-art {
-        grid-column: 2;
-        grid-row: 1 / 3;
-        min-height: 150px;
-        transform: translateX(-20px);
+        grid-column: 1;
+        grid-row: 2;
+        width: 100%;
+        min-height: 0;
         display: flex;
-        align-items: center;
         justify-content: center;
+        align-items: center;
+        transform: none;
     }
 
     .hero-art img {
-        display: block;
-        width: 140px;
+        width: 190px;
         max-width: 100%;
-        height: 150px;
+        height: 125px;
         object-fit: contain;
         margin: 0 auto;
     }
 
     .hero-details {
         grid-column: 1;
-        grid-row: 2;
+        grid-row: 3;
         width: 100%;
+        white-space: normal;
+        text-align: center;
         font-size: 13px;
         line-height: 1.8;
-        white-space: nowrap;
+        padding-bottom: 8px;
+        margin-top: 5px;
     }
 
-    /* FILA 2: ESCUT, NOM I MARCADOR */
+    /* FILA 2: MARCADOR */
     .score-card {
-        padding: 2px 8px 4px;
+        padding: 5px 8px;
+        margin-top: 12px;
     }
 
     .score-team-row {
         display: grid;
         grid-template-columns: 48px minmax(0, 1fr) 40px;
         column-gap: 3px;
-        gap: 3px;
         height: 48px;
         min-height: 48px;
         padding: 0 4px;
+        margin: 0;
         align-items: center;
     }
 
-    .score-team-row:first-child .score-team-logo,
-    .score-team-row:last-child .score-team-logo,
     .score-team-logo {
-        width: 44px;
-        height: 44px;
+        width: 44px !important;
+        height: 44px !important;
         object-fit: contain;
-        transform: none;
         justify-self: center;
-        align-self: center;
+        transform: none !important;
     }
 
     .score-team-name {
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: clamp(19px, 5.5vw, 25px);
-        font-weight: 900;
-        font-style: normal;
-        letter-spacing: 0;
-        line-height: 1;
-        text-align: center;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: clamp(19px, 5.5vw, 25px) !important;
+        font-weight: 900 !important;
+        font-style: normal !important;
+        letter-spacing: 0 !important;
+        line-height: 1 !important;
         white-space: nowrap;
-        min-width: 0;
-        padding: 0;
-        margin: 0;
-        transform: none;
-        -webkit-text-stroke: 0;
-        text-shadow: none;
+        text-align: center;
         justify-self: center;
+        padding: 0 !important;
+        margin: 0 !important;
+        transform: none !important;
+        -webkit-text-stroke: 0 !important;
+        text-shadow: none !important;
     }
 
     .score-team-points {
-        font-size: clamp(22px, 6vw, 28px);
-        font-weight: 900;
-        line-height: 1;
+        font-size: clamp(22px, 6vw, 28px) !important;
+        font-weight: 900 !important;
+        line-height: 1 !important;
+        padding: 0 !important;
+        margin: 0 !important;
         text-align: center;
-        padding: 0;
-        margin: 0;
-        transform: none;
         justify-self: center;
+        transform: none !important;
     }
 }
 

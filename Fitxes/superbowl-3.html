@@ -91,7 +91,7 @@ nav a:hover {
     color: #d4af37;
 }
 
-/* TOTA LA FITXA MÉS ESTRETA */
+/* CONTENIDOR */
 .container {
     max-width: 820px;
     width: 92%;
@@ -302,12 +302,10 @@ nav a:hover {
     color: #aeb8c9;
 }
 
-/* AFL / NFL EN BLANC */
 .team-info-card p strong {
     color: #ffffff;
 }
 
-/* COACH EN DAURAT */
 .team-info-card .coach-label {
     color: #d4af37 !important;
     font-weight: bold;
@@ -393,7 +391,6 @@ td:first-child {
     gap: 12px;
 }
 
-/* ALINEAR ELS TRES TÍTOLS */
 .highlights .highlight-card {
     justify-content: flex-start;
     padding-top: 14px;
@@ -481,6 +478,7 @@ td:first-child {
 
 /* ADAPTACIÓ A MÒBILS */
 @media (max-width: 650px) {
+
     header {
         justify-content: center;
         text-align: center;
@@ -496,31 +494,50 @@ td:first-child {
         margin-top: 14px;
     }
 
+    /* FILA 1: EXACTAMENT COM A LES FITXES I I II */
     .hero {
-        padding: 0 18px;
-        grid-template-columns: minmax(0, 1fr) 145px;
-        column-gap: 12px;
-        row-gap: 0;
+        padding: 18px 14px 12px;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        column-gap: 0;
+        row-gap: 5px;
     }
 
     .hero h1 {
-        font-size: clamp(28px, 7vw, 40px);
+        grid-column: 1;
+        grid-row: 1;
+        width: 100%;
+        text-align: center;
+        font-size: clamp(29px, 8vw, 40px);
     }
 
     .hero-art {
-        min-height: 150px;
+        grid-column: 1;
+        grid-row: 2;
+        min-height: 125px;
+        width: 100%;
     }
 
     .hero-art img {
-        width: 155px;
-        height: 165px;
+        width: 190px;
+        height: 125px;
+        max-width: 100%;
+        object-fit: contain;
     }
 
     .hero-details {
+        grid-column: 1;
+        grid-row: 3;
+        width: 100%;
         font-size: 13px;
         line-height: 1.8;
+        text-align: center;
+        white-space: normal;
+        margin-top: 0;
+        padding-bottom: 0;
     }
 
+    /* FITXES DELS EQUIPS */
     .team-info {
         grid-template-columns: 1fr;
     }
@@ -535,27 +552,36 @@ td:first-child {
         height: 70px;
     }
 
+    /* FILA 2: EXACTAMENT COM A LES FITXES I I II */
     .score-card {
-        padding: 5px 10px;
+        padding: 5px 8px;
+        margin-top: 12px;
     }
 
-    .score-team-row {
-        grid-template-columns: 58px minmax(0, 1fr) 55px;
-        gap: 10px;
-        min-height: 88px;
-        padding: 10px 2px;
-    }
-
+    .score-team-row,
+    .score-team-row:first-child,
     .score-team-row:nth-child(2) {
-        transform: translateY(15px);
+        display: grid;
+        grid-template-columns: 48px minmax(0, 1fr) 40px;
+        align-items: center;
+        column-gap: 3px;
+        height: 48px;
+        min-height: 48px;
+        padding: 0 4px;
+        transform: none;
     }
 
-    .score-team-logo {
-        width: 54px;
-        height: 54px;
+    .score-team-logo,
+    .score-team-row:nth-child(2) .score-team-logo {
+        width: 44px;
+        height: 44px;
+        object-fit: contain;
+        justify-self: center;
+        margin: 0;
+        position: static;
+        transform: none;
     }
 
-    /* NOMS ALINEATS EXACTAMENT COM A LA FITXA II */
     .score-team-name {
         font-family: Arial, Helvetica, sans-serif !important;
         font-size: clamp(19px, 5.5vw, 25px) !important;
@@ -566,17 +592,28 @@ td:first-child {
         white-space: nowrap;
         text-align: left !important;
         justify-self: start !important;
+        min-width: 0;
         padding: 0 !important;
         margin: 0 !important;
         transform: none !important;
-        -webkit-text-stroke: 0 !important;
         text-shadow: none !important;
+        -webkit-text-stroke: 0 !important;
     }
 
-    .score-team-points {
-        font-size: 42px;
+    .score-team-points,
+    .score-team-row:nth-child(2) .score-team-points {
+        font-size: clamp(22px, 6vw, 28px);
+        font-weight: 900;
+        line-height: 1;
+        text-align: center;
+        width: 40px;
+        justify-self: center;
+        padding: 0;
+        margin: 0;
+        transform: none;
     }
 
+    /* GAME HIGHLIGHTS */
     .highlights {
         grid-template-columns: 1fr;
     }

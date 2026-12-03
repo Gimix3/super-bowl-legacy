@@ -776,6 +776,67 @@ td:first-child {
         gap: 0;
     }
 }
+
+/* CORRECCIO DEL MARCADOR EN MOBILS */
+@media (max-width: 650px) {
+
+    .score-card {
+        padding: 2px 6px;
+    }
+
+    .score-team-row {
+        grid-template-columns: 48px minmax(0, 1fr) 36px;
+        column-gap: 4px;
+        height: 48px;
+        min-height: 48px;
+        padding: 0;
+        margin: 0;
+    }
+
+    /* ESCUTS */
+    .score-team-logo {
+        width: 44px !important;
+        height: 44px !important;
+        object-fit: contain;
+        transform: none !important;
+    }
+
+    .score-team-row:first-child .score-team-logo {
+        width: 48px !important;
+        height: 44px !important;
+    }
+
+    .score-team-row:last-child .score-team-logo {
+        width: 44px !important;
+        height: 44px !important;
+    }
+
+    /* NOMS DELS EQUIPS */
+    .score-team-name {
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: clamp(14px, 4.2vw, 19px) !important;
+        font-weight: 900 !important;
+        font-style: normal !important;
+        letter-spacing: 0 !important;
+        line-height: 1 !important;
+        white-space: nowrap;
+        padding: 0 !important;
+        margin: 0 !important;
+        transform: none !important;
+        -webkit-text-stroke: 0 !important;
+        text-shadow: none !important;
+    }
+
+    /* MARCADOR */
+    .score-team-points {
+        font-size: 30px !important;
+        line-height: 1 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        text-align: center;
+        transform: none !important;
+    }
+}
     
 </style>
     

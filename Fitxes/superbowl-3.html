@@ -19,15 +19,16 @@ footer {
 
 /* NAVEGACIÓ ENTRE FITXES */
 .fitxa-navigation {
-    position: absolute;
-    top: 60px;
-    left: 0;
-    right: 0;
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
     padding: 0 5px;
+    margin-bottom: 10px;
     pointer-events: none;
     z-index: 10;
 }
@@ -90,14 +91,14 @@ nav a:hover {
     color: #d4af37;
 }
 
-/* TOTA LA FITXA XXI MÉS ESTRETA */
+/* TOTA LA FITXA MÉS ESTRETA */
 .container {
     max-width: 820px;
     width: 92%;
     margin: 30px auto 50px;
 }
 
-/* FILA 1: TÍTOL A L'ESQUERRA I LOGO GRAN A LA DRETA */
+/* FILA 1 */
 .hero {
     border: 2px solid #d4af37;
     border-radius: 12px;
@@ -162,12 +163,10 @@ nav a:hover {
     color: #f4d46b;
 }
 
-/* FILA 2: LOGO + NOM DE L'EQUIP + MARCADOR */
+/* FILA 2: MARCADOR */
 .score-team-row:first-child {
     transform: translateY(-3px);
 }
-
-/* MARCADOR - MATEIX DISSENY I ALINEACIONS QUE FITXA 1 */
 
 .score-card {
     margin-top: 14px;
@@ -188,7 +187,7 @@ nav a:hover {
     padding: 0 6px 0 20px;
 }
 
-/* LOGO COLTS: MIDA I ALTURA ESPECÍFIQUES */
+/* LOGO COLTS */
 .score-team-row:nth-child(2) .score-team-logo {
     width: 48px;
     height: 48px;
@@ -231,7 +230,6 @@ nav a:hover {
     transform: translateY(3px);
 }
 
-    
 /* NEW YORK JETS */
 .score-team-row:first-child .score-team-name {
     color: #125740;
@@ -244,7 +242,7 @@ nav a:hover {
     -webkit-text-stroke: 1px #FFFFFF;
 }
 
-/* NÚMEROS - ALINEACIÓ FIXA */
+/* NÚMEROS */
 .score-team-points {
     color: #e8c65c;
     font-family: Arial, Helvetica, sans-serif;
@@ -259,11 +257,10 @@ nav a:hover {
     transform: translateX(-35px);
 }
 
-/* PETIT AJUST DEL 7 */
 .score-team-row:nth-child(2) .score-team-points {
     transform: translateX(-32px);
 }
-    
+
 /* FILA 3: FITXES DELS EQUIPS */
 .team-info {
     display: grid;
@@ -299,20 +296,18 @@ nav a:hover {
     color: #4A78B8;
 }
 
-/* RESTA DEL TEXT EN GRIS */
 .team-info-card p {
     font-size: 16px;
     line-height: 1.8;
     color: #aeb8c9;
 }
 
-
 /* AFL / NFL EN BLANC */
 .team-info-card p strong {
     color: #ffffff;
 }
 
-/* COACH I ENTRENADOR EN DAURAT */
+/* COACH EN DAURAT */
 .team-info-card .coach-label {
     color: #d4af37 !important;
     font-weight: bold;
@@ -323,7 +318,6 @@ nav a:hover {
     font-weight: bold;
 }
 
-    
 /* TÍTOLS DE LES SECCIONS */
 .section-title {
     color: #d4af37;
@@ -552,7 +546,6 @@ td:first-child {
         padding: 10px 2px;
     }
 
-    /* AL MÒBIL LES FILES JA TENEN PROU SEPARACIÓ */
     .score-team-row:nth-child(2) {
         transform: translateY(15px);
     }
@@ -562,10 +555,22 @@ td:first-child {
         height: 54px;
     }
 
+    /* NOMS ALINEATS EXACTAMENT COM A LA FITXA II */
     .score-team-name {
-        font-size: 14px;
-        letter-spacing: 0.5px;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: clamp(19px, 5.5vw, 25px) !important;
+        font-weight: 900 !important;
+        font-style: normal !important;
+        letter-spacing: 0 !important;
+        line-height: 1 !important;
         white-space: nowrap;
+        text-align: left !important;
+        justify-self: start !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        transform: none !important;
+        -webkit-text-stroke: 0 !important;
+        text-shadow: none !important;
     }
 
     .score-team-points {
@@ -617,7 +622,7 @@ tbody tr:last-child td:first-child {
         <a href="superbowl-4.html" title="Super Bowl IV">→</a>
     </div>
 
-    <!-- FILA 1: TÍTOL A L'ESQUERRA I LOGO A LA DRETA -->
+    <!-- FILA 1 -->
     <section class="hero">
         <h1>SUPER BOWL III</h1>
 
@@ -768,4 +773,3 @@ tbody tr:last-child td:first-child {
 
 </body>
 </html>
-

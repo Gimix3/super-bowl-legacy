@@ -777,68 +777,56 @@ td:first-child {
     }
 }
 
-/* CORRECCIO DEL MARCADOR EN MOBILS */
+/* MARCADOR - AJUST FINAL MOBIL */
 @media (max-width: 650px) {
 
-    .score-card {
-        padding: 2px 6px;
-    }
-
     .score-team-row {
-        grid-template-columns: 48px minmax(0, 1fr) 36px;
-        column-gap: 4px;
+        display: grid;
+        grid-template-columns: 48px minmax(0, 1fr) 40px;
+        column-gap: 3px;
         height: 48px;
         min-height: 48px;
-        padding: 0;
+        padding: 0 4px;
         margin: 0;
+        align-items: center;
     }
 
-    /* ESCUTS */
     .score-team-logo {
         width: 44px !important;
         height: 44px !important;
         object-fit: contain;
+        justify-self: center;
         transform: none !important;
     }
 
-    .score-team-row:first-child .score-team-logo {
-        width: 48px !important;
-        height: 44px !important;
+    .score-team-name {
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: clamp(19px, 5.5vw, 25px) !important;
+        font-weight: 900 !important;
+        font-style: normal !important;
+        letter-spacing: 0 !important;
+        line-height: 1 !important;
+        white-space: nowrap;
+        text-align: center;
+        justify-self: center;
+        padding: 0 !important;
+        margin: 0 !important;
+        transform: none !important;
+        -webkit-text-stroke: 0 !important;
+        text-shadow: none !important;
     }
 
-    .score-team-row:last-child .score-team-logo {
-        width: 44px !important;
-        height: 44px !important;
-    }
-
-    /* NOMS DELS EQUIPS */
-  .score-team-name {
-    font-family: Arial, Helvetica, sans-serif !important;
-    font-size: clamp(19px, 5.5vw, 25px) !important;
-    font-weight: 900 !important;
-    font-style: normal !important;
-    letter-spacing: 0 !important;
-    line-height: 1 !important;
-    white-space: nowrap;
-    padding: 0 !important;
-    margin: 0 !important;
-    transform: none !important;
-    -webkit-text-stroke: 0 !important;
-    text-shadow: none !important;
-}
-
-    /* MARCADOR */
-   .score-team-points {
-    font-size: clamp(19px, 5.5vw, 25px) !important;
-    font-weight: 900 !important;
-    line-height: 1 !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    text-align: center;
-    transform: none !important;
+    .score-team-points {
+        font-size: clamp(22px, 6vw, 28px) !important;
+        font-weight: 900 !important;
+        line-height: 1 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        text-align: center;
+        justify-self: center;
+        transform: none !important;
     }
 }
-    
 </style>
     
 </head>
